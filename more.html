@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>More about Me</title>
+
+  <style>
+    /* Universal Selector */
+    * {
+      box-sizing: border-box;
+    }
+
+    /* General */
+    body {
+      margin: 0;
+      background-color: aliceblue;
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      background-color: rgb(117, 105, 105);
+      padding: 10px;
+      text-align: center;
+      color: white;
+    }
+
+    /* Headings (Class Selectors) */
+    .Hobbies, .Anime, .kpop {
+      font-weight: lighter;
+      color: rgb(197, 156, 79);
+      text-decoration: underline;
+    }
+
+    /* Back link (Class + Element Selector) */
+    .return {
+      text-decoration: none;
+      padding: 8px 12px;
+      color: white;
+      background: rgb(65, 65, 65);
+      border-radius: 5px;
+      font-size: 14px;
+    }
+
+    .return:hover {
+      background: rgb(40, 40, 40);
+    }
+
+    /* Lists (Type Selector) */
+    ul, ol {
+      padding-left: 20px;
+    }
+
+    /* Form (Type + Id + Attribute Selectors) */
+    form {
+      margin: 20px auto;
+      padding: 15px;
+      border: 2px solid rgb(100, 100, 100);
+      border-radius: 10px;
+      max-width: 400px;
+      background-color: white;
+    }
+
+    form h1 {
+      text-align: center;
+      font-size: 22px;
+      color: rgb(70, 70, 70);
+    }
+
+    form div {
+      margin-bottom: 15px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+      color: rgb(70, 70, 70);
+    }
+
+    input[type="text"], 
+    input[type="email"], 
+    select {
+      width: 100%;
+      padding: 8px;
+      border-radius: 5px;
+      border: 1px solid rgb(150, 150, 150);
+    }
+
+    button {
+      padding: 8px 15px;
+      border: none;
+      border-radius: 5px;
+      background-color: rgb(117, 105, 105);
+      color: white;
+      cursor: pointer;
+      margin-right: 10px;
+    }
+
+    button:hover {
+      background-color: rgb(80, 70, 70);
+    }
+
+    /* Responsive (Media Query) */
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 18px;
+      }
+
+      form {
+        width: 90%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1><i>What's more about me? 😀</i></h1>
+    <nav>
+      <a class="return" href="josh.html">Back ↩️</a>
+    </nav>
+  </header>
+
+  <!-- Music -->
+  <audio autoplay src="music.mp4"></audio>
+
+  <hr>
+
+  <!-- Sections -->
+  <div>
+    <h3 class="Hobbies">My Hobbies</h3>
+    <ul>
+      <li>Watching Anime</li>
+      <li>Listening to Music</li>
+      <li>Dancing</li>
+    </ul>
+  </div>
+
+  <div>
+    <h3 class="Anime">My Favorite Anime</h3>
+    <ul>
+      <li>Black Clover</li>
+      <li>Naruto Shippuden</li>
+      <li>Hero Academia</li>
+    </ul>
+  </div>
+
+  <div>
+    <h3 class="kpop">My Top Kpop Idols</h3>
+    <ol>
+      <li>Babymonster</li>
+      <li>Treasure</li>
+      <li>Blackpink</li>
+    </ol>
+  </div>
+
+  <hr>
+
+  <!-- Form -->
+  <form>
+    <h1>What's yours??</h1>
+
+    <div>
+      <label for="name">Your name</label>
+      <input type="text" id="name" placeholder="Name...">
+    </div>
+
+    <div>
+      <label for="email">Your email</label>
+      <input type="email" id="email" placeholder="Email..." required>
+    </div>
+
+    <div>
+      <label for="Favorite">Favorite Kpop</label>
+      <select id="Favorite">
+        <option value="Blackpink">Blackpink</option>
+        <option value="Bts">BTS</option>
+        <option value="Momoland">Momoland</option>
+        <option value="Ive">IVE</option>
+      </select>
+    </div>
+
+    <div>
+      <label for="FastFood">Fast Food</label>
+      <select id="FastFood">
+        <option value="Jollibee">Jollibee</option>
+        <option value="Mcdo">McDo</option>
+        <option value="Chowking">Chowking</option>
+        <option value="Inasal">Inasal</option>
+      </select>
+    </div>
+
+    <div>
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+    </div>
+  </form>
+</body>
+</html>
